@@ -117,3 +117,9 @@ dependencies {
         implementation jscFlavor
     }
 }
+
+/**
+ * This line is required for react-native-vector-icons
+ * It copies the icon fonts into your Android project during build
+ */
+apply from: "../../node_modules/react-native-vector-icons/fonts.gradle"
